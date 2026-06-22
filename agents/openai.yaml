@@ -1,0 +1,18 @@
+# Codex (OpenAI) — Agent metadata
+
+name: EC Product Video Pipeline
+description: >
+  E-commerce product video pipeline: product listing → AI image prompts
+  → storyboard → Seedance video. Turn Pinduoduo/Taobao/Shopify product
+  info into a 15-second product video. Triggers on product video,
+  e-commerce video, Seedance, Seedream, storyboard for product.
+  For cinematic storyboarding (not e-commerce), use storyboard-video-previs.
+  For static product images only, use ec-visual.
+
+policy:
+  allow_implicit_invocation: true
+
+metadata:
+  version: 1.0.0
+  stages: 3
+  platforms: Seedream 5.0 Lite, Seedance 2.0
