@@ -67,7 +67,8 @@ SKILL.md                                  # 编排器 (3 Stage)
 
 | 版本 | 变化 |
 |------|------|
-| **v1.0** | 初始化：3 Stage 管线 (Image → Storyboard → Seedance)，适配火山引擎 Agent Plan |
+| **v1.0** | 初始：3 Stage 管线 (Image → Storyboard → Seedance)，适配火山引擎 Agent Plan |
+| **v1.1** | 新增 Free 模式：支持即梦/可灵/通义万相免费工具，零成本出片 |
 
 ---
 
